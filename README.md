@@ -44,7 +44,7 @@ https://vision.leadrai.com/api/forms/6836675363c8a1cc4fbb14dc2a805402
 ## Practice details
 
 - **Address:** 130 S Main St Suite 213, Sebastopol, CA 95472
-- **Phone:** (707) 321-1586
+- **Phone:** (707) 876-0831
 - **Office hours:** Mon–Fri 8:00am–6:30pm · Sat 8:00am–12:00pm · Sun closed
 - **Walk-in hours:** Wed & Fri 9:00am–12:00pm (no appointment necessary)
 - **Adjusting hours:** Mon 8:00am–11:00pm · Wed & Fri 8:00am–1:00pm, 3:00pm–5:00pm · Sat 9:00am–12:00pm
